@@ -1,1 +1,2 @@
-Welcome to the hello-world wiki!
+# 简介
+# 基本语法
